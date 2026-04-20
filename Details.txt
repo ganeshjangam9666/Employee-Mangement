@@ -1,0 +1,7 @@
+		EmpName		EmpId		Salary
+		
+		Raju		12345		50000
+		
+		Ravi		12346		45000
+		
+		Sonu		12347		40000
